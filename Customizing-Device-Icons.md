@@ -20,16 +20,16 @@ Device icons can be customized, by creating bitmap files that are placed in the 
     * Keypad Locked.bmp
     * Door Strike Locked Clock.bmp
     * Door Strike Unlocked Clock.bmp
-    * Door Strike Locked
-    * Door Strike Unlocked
-    * Door Lock
-    * Area
-    * Door Contact
-    * Monitor Point
-    * Sensor Off
-    * Sensor Secure
-    * Sensor Active
-    * Sensor Fault
+    * Door Strike Locked.bmp
+    * Door Strike Unlocked.bmp
+    * Door Lock.bmp
+    * Area.bmp
+    * Door Contact.bmp
+    * Monitor Point.bmp
+    * Sensor Off.bmp
+    * Sensor Secure.bmp
+    * Sensor Active.bmp
+    * Sensor Fault.bmp
 
-It is recommeneded that all bitmap files be 32 x 32 pixels with no more than 24 bit color.
+It is recommended that all bitmap files be 32 x 32 pixels with no more than 24 bit color.
 
