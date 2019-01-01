@@ -31,5 +31,5 @@ Device icons can be customized, by creating bitmap files that are placed in the 
     * Sensor Active.bmp
     * Sensor Fault.bmp
 
-It is recommended that all bitmap files be 32 x 32 pixels with no more than 24 bit color.  Customized icons will appear in the Hardware Tree, Graphic Maps, Event Manager, and Point Status of the software.
+It is recommended that all bitmap files be 32 x 32 pixels with no more than 24 bit color.  Customized icons will appear in the Hardware Tree and Graphic Maps of the software.
 
